@@ -1,4 +1,5 @@
 # Resume-Screening-and-Job-Category-Classifier
+Day 1-4 AL/ML project
 ## target:
 To predict whether a candidate is suitable or not suitable for a job.
 ## Task:
