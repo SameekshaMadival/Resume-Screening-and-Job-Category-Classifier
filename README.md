@@ -1,10 +1,12 @@
 # Resume-Screening-and-Job-Category-Classifier
 Day 1-4 AL/ML project
 ## target:
-To predict whether a candidate is suitable or not suitable for a job.
+Job Category (Data Science, HR, Java Developer, Python Developer, etc.)
 ## Task:
-Classification – classifying resumes based on job requirements.
+Classification – Multi-class Classification (the model predicts a category/name) 
 ## Features: 
-Education, skills, work experience, certifications and technical knowledge.
+Resume text, skills, education, experience, qualifications, programming languages
 ## Measure:
-Accuracy, Precision, Recall and F1-score to check how well the model works.
+Accuracy, Precision, Recall and F1-Score
+## User: 
+HR teams and recruitment companies that screen resumes and identify suitable job categories
